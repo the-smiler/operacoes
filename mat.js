@@ -1,0 +1,40 @@
+
+
+let numero1 = 10;
+let numero2 = 5;
+
+console.log("Soma:", numero1 + numero2);
+console.log("Subtração:", numero1 - numero2);
+console.log("Multiplicação:", numero1 * numero2);
+console.log("Divisão:", numero1 / numero2);
+
+
+let numero = 8;
+
+console.log("Dobro:", numero * 2);
+console.log("Triplo:", numero * 3);
+
+
+
+let nome = prompt("Digite seu nome:");
+let idade = prompt("Digite sua idade:");
+
+console.log(Olá, ${nome}! Seja bem-vindo! Você tem ${idade} anos.);
+
+
+
+let nota1 = Number(prompt("Digite a primeira nota:"));
+let nota2 = Number(prompt("Digite a segunda nota:"));
+let nota3 = Number(prompt("Digite a terceira nota:"));
+
+let media = (nota1 + nota2 + nota3) / 3;
+
+console.log("Nota 1:", nota1);
+console.log("Nota 2:", nota2);
+console.log("Nota 3:", nota3);
+console.log("Média:", media);
+
+
+
+
+let usuarioCorreto = "admin"
